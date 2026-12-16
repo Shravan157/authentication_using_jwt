@@ -1,0 +1,17 @@
+[project]
+name = "demo-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bcrypt>=5.1.0",
+    "fastapi>=0.168.1",
+    "psycopg>=3.3.10",
+    "pydantic>=2.14.4",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.58.0",
+]
