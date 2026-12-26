@@ -200,6 +200,27 @@ pyproject.toml          Project metadata and dependencies
 uv.lock                 Locked dependency versions
 ```
 
+
+uv add alembic 
+
+alembic init migrations
+
+Inside the env.py file 
+-> target_metadata = Base.metadata
+-> config = context.config
+
+-> config.set_main_option(
+	"sqlalchemy.url",
+	settings.database.url.get_secret_value().replace("%","%%")
+)
+
+
+alembic.current
+
+alembic revision --autogenerate -m "initial_schema"
+
+alembic upgrade head
+
 ## Known Limitations
 
 - The application does not implement refresh tokens or JWT revocation.
